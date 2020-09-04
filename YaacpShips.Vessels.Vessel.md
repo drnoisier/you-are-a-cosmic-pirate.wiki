@@ -1,4 +1,4 @@
-# Vessel
+# YaacpShips.Vessels.Vessel
 Абстрактный класс, от которого наследуются классы судов.
 ## Поля
 private _Cannon[]_ **armament** — вооружение судна.

@@ -34,7 +34,7 @@ private _Cannon[]_ **armament** — вооружение судна.
 
 **_protected_ set**
 ### public _int_ Size — условный размер корабля
-**get*
+**get**
 
 **_protected_ set**
 ### public _string_ Status — статус корабля
